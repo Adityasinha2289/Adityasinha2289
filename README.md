@@ -1,5 +1,10 @@
 # 💫 About Me:
-RenoCRED (Financial copilot and credit card recommendation model)<br>Btech Computer Science Engineer 3rd year <br>currently doing DSA <br>also doing Data Science as Specialisation
+🚀 Founder & Builder of RenoCRED (AI-Powered Financial Copilot & Credit Card Recommendation Platform)<br>
+🎓 B.Tech Computer Science Engineering (3rd Year)<br>
+💻 Actively Strengthening Problem-Solving Skills through Data Structures & Algorithms (DSA)<br>
+📊 Pursuing a Specialization in Data Science with a Focus on AI & Analytics<br>
+🤖 Passionate about Artificial Intelligence, FinTech, and Product Development<br>
+📈 Exploring the Intersection of Technology, Finance, and Data-Driven Decision Making
 
 
 ## 🌐 Socials:
